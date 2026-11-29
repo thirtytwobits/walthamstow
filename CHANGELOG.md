@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+- Walthamstow takes `jsonschema` 0.61.
+
 ## 0.13.0
 
 ### Breaking

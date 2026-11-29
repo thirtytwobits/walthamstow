@@ -34,7 +34,7 @@ clerkenwell-schema = { git = "https://github.com/thirtytwobits/clerkenwell", tag
 clerkenwell-session = { git = "https://github.com/thirtytwobits/clerkenwell", tag = "v0.16.0" }
 clerkenwell-store = { git = "https://github.com/thirtytwobits/clerkenwell", tag = "v0.16.0" }
 jiff = { version = "1.0.2", default-features = false, features = ["serde", "std"] }
-jsonschema = { version = "0.60.2", default-features = false, features = ["idna", "resolve-file", "resolve-http", "tls-ring"] }
+jsonschema = { version = "0.61.2", default-features = false, features = ["idna", "resolve-file", "resolve-http", "tls-ring"] }
 percent-encoding = "2.3.2"
 rand = { version = "0.9.2", features = ["small_rng"] }
 rustix = { version = "1.1.4", features = ["fs"] }

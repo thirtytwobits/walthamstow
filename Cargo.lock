@@ -3599,7 +3599,7 @@ dependencies = [
 
 [[package]]
 name = "walthamstow-kernel"
-version = "0.13.1"
+version = "0.14.0"
 dependencies = [
  "anyhow",
  "cap-fs-ext",
@@ -3624,7 +3624,7 @@ dependencies = [
 
 [[package]]
 name = "walthamstow-logs"
-version = "0.13.1"
+version = "0.14.0"
 dependencies = [
  "cap-std",
  "clerkenwell-events",
@@ -3640,7 +3640,7 @@ dependencies = [
 
 [[package]]
 name = "walthamstow-ops"
-version = "0.13.1"
+version = "0.14.0"
 dependencies = [
  "anyhow",
  "cap-std",
@@ -3658,7 +3658,7 @@ dependencies = [
 
 [[package]]
 name = "walthamstow-ops-example"
-version = "0.13.1"
+version = "0.14.0"
 dependencies = [
  "axum",
  "clapham",
@@ -3677,7 +3677,7 @@ dependencies = [
 
 [[package]]
 name = "walthamstow-upgrades"
-version = "0.13.1"
+version = "0.14.0"
 dependencies = [
  "anyhow",
  "cap-fs-ext",
@@ -3690,7 +3690,7 @@ dependencies = [
 
 [[package]]
 name = "walthamstow-workspace"
-version = "0.13.1"
+version = "0.14.0"
 dependencies = [
  "anyhow",
  "cap-fs-ext",
@@ -4045,7 +4045,7 @@ checksum = "3ad82d2a33cdc9674dc7465672f271e096168fcdbe0f799d9e6db8c5892679dc"
 
 [[package]]
 name = "xtask"
-version = "0.13.1"
+version = "0.14.0"
 dependencies = [
  "regex-lite",
  "serde_json",

@@ -406,12 +406,12 @@ checksum = "1c133bc6a41be0d194c306b5506d15e6feeea7b1d6604bd3f8310dfb2ca96486"
 
 [[package]]
 name = "clapham"
-version = "0.7.0"
-source = "git+https://github.com/thirtytwobits/clapham?tag=v0.7.0#ffc788a554ec46b951e483e6f4816710fc36744b"
+version = "0.8.0"
+source = "git+https://github.com/thirtytwobits/clapham?tag=v0.8.0#061c7a2ff567d3f405fb449f242d268001e743e6"
 dependencies = [
  "base16ct",
  "futures-util",
- "jsonschema 0.60.2",
+ "jsonschema",
  "schemars",
  "serde",
  "serde_json",
@@ -421,8 +421,8 @@ dependencies = [
 
 [[package]]
 name = "clapham-cli"
-version = "0.7.0"
-source = "git+https://github.com/thirtytwobits/clapham?tag=v0.7.0#ffc788a554ec46b951e483e6f4816710fc36744b"
+version = "0.8.0"
+source = "git+https://github.com/thirtytwobits/clapham?tag=v0.8.0#061c7a2ff567d3f405fb449f242d268001e743e6"
 dependencies = [
  "clap",
  "clap_complete",
@@ -439,8 +439,8 @@ dependencies = [
 
 [[package]]
 name = "clapham-conformance"
-version = "0.7.0"
-source = "git+https://github.com/thirtytwobits/clapham?tag=v0.7.0#ffc788a554ec46b951e483e6f4816710fc36744b"
+version = "0.8.0"
+source = "git+https://github.com/thirtytwobits/clapham?tag=v0.8.0#061c7a2ff567d3f405fb449f242d268001e743e6"
 dependencies = [
  "clapham",
  "clapham-cli",
@@ -458,15 +458,15 @@ dependencies = [
 
 [[package]]
 name = "clapham-mcp-client"
-version = "0.7.0"
-source = "git+https://github.com/thirtytwobits/clapham?tag=v0.7.0#ffc788a554ec46b951e483e6f4816710fc36744b"
+version = "0.8.0"
+source = "git+https://github.com/thirtytwobits/clapham?tag=v0.8.0#061c7a2ff567d3f405fb449f242d268001e743e6"
 dependencies = [
  "base16ct",
  "bytes",
  "clapham",
  "futures-util",
  "http",
- "jsonschema 0.60.2",
+ "jsonschema",
  "reqwest 0.12.28",
  "rmcp",
  "serde",
@@ -481,8 +481,8 @@ dependencies = [
 
 [[package]]
 name = "clapham-mcp-server"
-version = "0.7.0"
-source = "git+https://github.com/thirtytwobits/clapham?tag=v0.7.0#ffc788a554ec46b951e483e6f4816710fc36744b"
+version = "0.8.0"
+source = "git+https://github.com/thirtytwobits/clapham?tag=v0.8.0#061c7a2ff567d3f405fb449f242d268001e743e6"
 dependencies = [
  "axum",
  "base16ct",
@@ -505,8 +505,8 @@ dependencies = [
 
 [[package]]
 name = "clerkenwell-axum"
-version = "0.16.0"
-source = "git+https://github.com/thirtytwobits/clerkenwell?tag=v0.16.0#a65ad68b6d12e68cfa4826ecd9f5a32e9d973b19"
+version = "0.17.0"
+source = "git+https://github.com/thirtytwobits/clerkenwell?tag=v0.17.0#f8c8a6cf5c964dcfa42e6bc8e8f0d23e9e29765b"
 dependencies = [
  "axum",
  "clerkenwell-events",
@@ -520,8 +520,8 @@ dependencies = [
 
 [[package]]
 name = "clerkenwell-doc"
-version = "0.16.0"
-source = "git+https://github.com/thirtytwobits/clerkenwell?tag=v0.16.0#a65ad68b6d12e68cfa4826ecd9f5a32e9d973b19"
+version = "0.17.0"
+source = "git+https://github.com/thirtytwobits/clerkenwell?tag=v0.17.0#f8c8a6cf5c964dcfa42e6bc8e8f0d23e9e29765b"
 dependencies = [
  "base64 0.23.1",
  "clerkenwell-schema",
@@ -533,8 +533,8 @@ dependencies = [
 
 [[package]]
 name = "clerkenwell-events"
-version = "0.16.0"
-source = "git+https://github.com/thirtytwobits/clerkenwell?tag=v0.16.0#a65ad68b6d12e68cfa4826ecd9f5a32e9d973b19"
+version = "0.17.0"
+source = "git+https://github.com/thirtytwobits/clerkenwell?tag=v0.17.0#f8c8a6cf5c964dcfa42e6bc8e8f0d23e9e29765b"
 dependencies = [
  "serde",
  "serde_json",
@@ -542,8 +542,8 @@ dependencies = [
 
 [[package]]
 name = "clerkenwell-ops"
-version = "0.16.0"
-source = "git+https://github.com/thirtytwobits/clerkenwell?tag=v0.16.0#a65ad68b6d12e68cfa4826ecd9f5a32e9d973b19"
+version = "0.17.0"
+source = "git+https://github.com/thirtytwobits/clerkenwell?tag=v0.17.0#f8c8a6cf5c964dcfa42e6bc8e8f0d23e9e29765b"
 dependencies = [
  "base64 0.23.1",
  "clapham",
@@ -560,8 +560,8 @@ dependencies = [
 
 [[package]]
 name = "clerkenwell-schema"
-version = "0.16.0"
-source = "git+https://github.com/thirtytwobits/clerkenwell?tag=v0.16.0#a65ad68b6d12e68cfa4826ecd9f5a32e9d973b19"
+version = "0.17.0"
+source = "git+https://github.com/thirtytwobits/clerkenwell?tag=v0.17.0#f8c8a6cf5c964dcfa42e6bc8e8f0d23e9e29765b"
 dependencies = [
  "clerkenwell-events",
  "schemars",
@@ -571,8 +571,8 @@ dependencies = [
 
 [[package]]
 name = "clerkenwell-session"
-version = "0.16.0"
-source = "git+https://github.com/thirtytwobits/clerkenwell?tag=v0.16.0#a65ad68b6d12e68cfa4826ecd9f5a32e9d973b19"
+version = "0.17.0"
+source = "git+https://github.com/thirtytwobits/clerkenwell?tag=v0.17.0#f8c8a6cf5c964dcfa42e6bc8e8f0d23e9e29765b"
 dependencies = [
  "clerkenwell-events",
  "clerkenwell-schema",
@@ -585,8 +585,8 @@ dependencies = [
 
 [[package]]
 name = "clerkenwell-store"
-version = "0.16.0"
-source = "git+https://github.com/thirtytwobits/clerkenwell?tag=v0.16.0#a65ad68b6d12e68cfa4826ecd9f5a32e9d973b19"
+version = "0.17.0"
+source = "git+https://github.com/thirtytwobits/clerkenwell?tag=v0.17.0#f8c8a6cf5c964dcfa42e6bc8e8f0d23e9e29765b"
 dependencies = [
  "base64 0.23.1",
  "clerkenwell-doc",
@@ -879,17 +879,6 @@ checksum = "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb"
 dependencies = [
  "libc",
  "windows-sys 0.61.2",
-]
-
-[[package]]
-name = "fancy-regex"
-version = "0.19.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d301f5bf187b3c295fce6468d3875037a0bccc5f6b151c63cac2f85babf21912"
-dependencies = [
- "bit-set",
- "regex-automata",
- "regex-syntax",
 ]
 
 [[package]]
@@ -1694,34 +1683,6 @@ dependencies = [
 
 [[package]]
 name = "jsonschema"
-version = "0.60.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a42a11b47492e6a2cc76e9c7bcc8077776cb31dac444e0795d7f61bcc6441c08"
-dependencies = [
- "ahash",
- "bytecount",
- "data-encoding",
- "email_address",
- "fancy-regex 0.19.2",
- "fraction",
- "getrandom 0.3.4",
- "itoa",
- "jsonschema-regex 0.60.2",
- "jsonschema-value 0.60.2",
- "num-cmp",
- "num-traits",
- "percent-encoding",
- "referencing 0.60.2",
- "regex",
- "serde",
- "serde_json",
- "strum",
- "unicode-general-category",
- "uuid-simd",
-]
-
-[[package]]
-name = "jsonschema"
 version = "0.61.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0e37f27df77c7887edbc5f5a59ecd8e5ec4a669319266ec1b61068667a603183"
@@ -1730,17 +1691,17 @@ dependencies = [
  "bytecount",
  "data-encoding",
  "email_address",
- "fancy-regex 0.20.2",
+ "fancy-regex",
  "fraction",
  "getrandom 0.3.4",
  "idna",
  "itoa",
- "jsonschema-regex 0.61.2",
- "jsonschema-value 0.61.2",
+ "jsonschema-regex",
+ "jsonschema-value",
  "num-cmp",
  "num-traits",
  "percent-encoding",
- "referencing 0.61.2",
+ "referencing",
  "regex",
  "reqwest 0.13.5",
  "rustls",
@@ -1753,37 +1714,11 @@ dependencies = [
 
 [[package]]
 name = "jsonschema-regex"
-version = "0.60.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "107aeb6ff14b8deb5610096a8ce5c554ec89806b521147eaeb3cae05b07edb7a"
-dependencies = [
- "regex-syntax",
-]
-
-[[package]]
-name = "jsonschema-regex"
 version = "0.61.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7e41151614b6c927e21982be8bef5a26741ae5a0ae6a781eedee2aa930a980e6"
 dependencies = [
  "regex-syntax",
-]
-
-[[package]]
-name = "jsonschema-value"
-version = "0.60.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e281d6b177bb4834f2ffd6f92aa0443cffe29c996b251c8d94eb6f456186feba"
-dependencies = [
- "ahash",
- "bytecount",
- "fraction",
- "getrandom 0.3.4",
- "memchr",
- "num-cmp",
- "num-traits",
- "serde_json",
- "zmij",
 ]
 
 [[package]]
@@ -2523,23 +2458,6 @@ dependencies = [
 
 [[package]]
 name = "referencing"
-version = "0.60.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f42818036d3b37cda6bd4c494543158a36e431cb717015ef7c93acc6ba214d3b"
-dependencies = [
- "ahash",
- "fluent-uri",
- "getrandom 0.3.4",
- "hashbrown 0.17.1",
- "itoa",
- "micromap",
- "parking_lot",
- "percent-encoding",
- "serde_json",
-]
-
-[[package]]
-name = "referencing"
 version = "0.61.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a028057ef852c58a42d75e09da87b5e733f4030f4c7411728955e4f87203a577"
@@ -2686,9 +2604,9 @@ dependencies = [
 
 [[package]]
 name = "rmcp"
-version = "3.9.0"
+version = "3.11.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d24a7e92f4bcaa36b97fa93c4fa7ca8f3e669eced949345b3462dba333c7f909"
+checksum = "391f153431ab68664d946513ea0cb3edbca78eaf99c5a983036cacab6220d85b"
 dependencies = [
  "async-trait",
  "base64 0.23.1",
@@ -2701,6 +2619,7 @@ dependencies = [
  "indexmap",
  "libc",
  "pastey",
+ "percent-encoding",
  "pin-project-lite",
  "rand 0.10.3",
  "schemars",
@@ -2714,6 +2633,8 @@ dependencies = [
  "tokio-util",
  "tower-service",
  "tracing",
+ "unicode-general-category",
+ "unicode-normalization",
  "uuid",
 ]
 
@@ -3586,6 +3507,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
 
 [[package]]
+name = "unicode-normalization"
+version = "0.1.26"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "75cd3fb03d5288b3ba9a1ee103ac7e9cbb59f0b03d64f8ddfcc04dd42758a85d"
+dependencies = [
+ "tinyvec",
+]
+
+[[package]]
 name = "unsafe-libyaml"
 version = "0.2.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3669,7 +3599,7 @@ dependencies = [
 
 [[package]]
 name = "walthamstow-kernel"
-version = "0.13.1"
+version = "0.14.0"
 dependencies = [
  "anyhow",
  "cap-fs-ext",
@@ -3694,7 +3624,7 @@ dependencies = [
 
 [[package]]
 name = "walthamstow-logs"
-version = "0.13.1"
+version = "0.14.0"
 dependencies = [
  "cap-std",
  "clerkenwell-events",
@@ -3710,7 +3640,7 @@ dependencies = [
 
 [[package]]
 name = "walthamstow-ops"
-version = "0.13.1"
+version = "0.14.0"
 dependencies = [
  "anyhow",
  "cap-std",
@@ -3728,7 +3658,7 @@ dependencies = [
 
 [[package]]
 name = "walthamstow-ops-example"
-version = "0.13.1"
+version = "0.14.0"
 dependencies = [
  "axum",
  "clapham",
@@ -3747,7 +3677,7 @@ dependencies = [
 
 [[package]]
 name = "walthamstow-upgrades"
-version = "0.13.1"
+version = "0.14.0"
 dependencies = [
  "anyhow",
  "cap-fs-ext",
@@ -3760,7 +3690,7 @@ dependencies = [
 
 [[package]]
 name = "walthamstow-workspace"
-version = "0.13.1"
+version = "0.14.0"
 dependencies = [
  "anyhow",
  "cap-fs-ext",
@@ -3769,7 +3699,7 @@ dependencies = [
  "clerkenwell-events",
  "clerkenwell-schema",
  "clerkenwell-store",
- "jsonschema 0.61.2",
+ "jsonschema",
  "serde",
  "serde_json",
  "serde_yaml",
@@ -4115,7 +4045,7 @@ checksum = "3ad82d2a33cdc9674dc7465672f271e096168fcdbe0f799d9e6db8c5892679dc"
 
 [[package]]
 name = "xtask"
-version = "0.13.1"
+version = "0.14.0"
 dependencies = [
  "regex-lite",
  "serde_json",
